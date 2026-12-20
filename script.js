@@ -139,3 +139,42 @@ document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
 /* ---------- footer year ---------- */
 document.getElementById("year").textContent = new Date().getFullYear();
+
+
+/* ================= CHRISTMAS SALE ================= */
+// Sale ends 31 Dec 2026, 11:59 PM Pakistan time. After that the page
+// automatically hides sale prices and shows the regular prices.
+const SALE_END = new Date("2026-12-31T23:59:59+05:00");
+const cd = document.getElementById("countdown");
+function tick() {
+  const ms = SALE_END - new Date();
+  if (ms <= 0) { document.body.classList.add("sale-over"); return false; }
+  const d = Math.floor(ms / 86400000), h = Math.floor(ms / 3600000) % 24,
+        m = Math.floor(ms / 60000) % 60, s = Math.floor(ms / 1000) % 60;
+  if (cd) cd.textContent = `Ends in ${d}d ${String(h).padStart(2,"0")}h ${String(m).padStart(2,"0")}m ${String(s).padStart(2,"0")}s`;
+  return true;
+}
+if (tick()) { const t = setInterval(() => { if (!tick()) clearInterval(t); }, 1000); }
+
+/* snowfall on the home (hero) section */
+(() => {
+  const box = document.getElementById("snow");
+  if (!box || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const hero = box.parentElement;
+  const colors = ["#C49A55", "#A9BBA8", "#B3262E", "#173E32", "#d9c08f"];
+  const shapes = ["❄", "❅", "❆", "•"];
+  const count = innerWidth < 600 ? 30 : 70;
+  const setH = () => box.style.setProperty("--h", hero.offsetHeight + 60 + "px");
+  setH(); addEventListener("resize", setH);
+  for (let i = 0; i < count; i++) {
+    const f = document.createElement("span");
+    f.className = "flake";
+    const dot = Math.random() < 0.35;
+    f.textContent = dot ? "•" : shapes[Math.floor(Math.random() * 3)];
+    const size = dot ? 8 + Math.random() * 8 : 18 + Math.random() * 22;
+    const fall = 9 + Math.random() * 12;
+    f.style.cssText = `left:${Math.random() * 100}%;font-size:${size}px;color:${colors[Math.floor(Math.random() * colors.length)]};` +
+      `opacity:${0.6 + Math.random() * 0.35};animation-duration:${fall}s,${2 + Math.random() * 3}s;animation-delay:-${Math.random() * fall}s,-${Math.random() * 3}s;`;
+    box.appendChild(f);
+  }
+})();

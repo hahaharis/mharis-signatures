@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>M. Haris | Custom Handwritten Signature Design</title>
+  <title>Christmas Sale | M. Haris Custom Handwritten Signatures</title>
   <meta name="description" content="Custom signature design, genuinely handwritten with a pen. No fonts, no templates, no AI. Professional signatures for business owners, creators and professionals." />
   <meta property="og:title" content="M. Haris | Custom Handwritten Signature Design" />
   <meta property="og:description" content="One Time, But a Lifetime! Pen-drawn signatures, delivered digitally with a practice sheet and video tutorial." />
@@ -12,9 +12,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
+
+  <div class="xmas-bar" id="xmas-bar">
+    <span class="xmas-bar-text sale-only">🎄 <b>Christmas Sale</b> &middot; Up to 40% off every signature package &middot; Ends 31 December</span>
+    <span class="xmas-countdown sale-only" id="countdown"></span>
+    <a href="#packages" class="xmas-bar-btn sale-only">See sale prices</a>
+  </div>
 
   <header class="nav">
     <div class="container nav-inner">
@@ -36,7 +42,9 @@
 
     <!-- HERO -->
     <section class="hero">
+      <div id="snow" aria-hidden="true"></div>
       <div class="container hero-inner">
+        <p class="xmas-pill sale-only">🎁 Christmas Sale &middot; Save up to 40% until 31 December</p>
         <p class="eyebrow">Custom Signature Design &amp; Branding</p>
         <h1>Your signature,<br /><em>drawn by hand.</em></h1>
         <p class="lead">Every signature is genuinely handwritten with a pen. Never fonts, templates, AI or iPad. A mark that's yours, made once, and kept for a lifetime.</p>
@@ -138,42 +146,87 @@
     </section>
 
     <!-- PACKAGES -->
-    <section id="packages" class="section">
+    <section id="packages" class="section packages-section">
       <div class="container">
-        <p class="eyebrow">Packages</p>
+        <p class="eyebrow"><span class="sale-only">🎄 Christmas Sale &middot; </span>Packages</p>
         <h2>Choose your package</h2>
-        <p class="section-lead">Every package includes 5 handwritten concepts and unlimited revisions of your chosen design.</p>
+        <p class="section-lead"><span class="sale-only"><b>Christmas prices are live until 31 December.</b> </span>Every package is drawn by hand with a real pen, includes 5 handwritten concepts and unlimited revisions on the one you choose.</p>
         <div class="packages">
-          <article class="package">
+          <article class="package ">
+            
+            <span class="sale-tag sale-only">Save $20</span>
             <h3>Start-Up Business</h3>
-            <p class="price">From $30</p>
+            <p class="pkg-tag">One signature, ready to use</p>
+            <div class="price-row">
+              <span class="price-now sale-only">$30</span>
+              <span class="price-was sale-only">$50</span>
+              <span class="price-regular regular-only">$50</span>
+            </div>
+            <p class="pkg-who"><b>Best for:</b> professionals who need a clean, unique signature for documents, contracts and email.</p>
             <ul>
-              <li>5 handwritten signature concepts</li>
-              <li>1 final digital file</li>
-              <li>PNG &amp; JPG formats</li>
-              <li>Commercial usage rights</li>
+                <li>5 handwritten signature concepts to choose from</li>
+                <li>Unlimited revisions on your chosen concept</li>
+                <li>1 final digital signature file</li>
+                <li>High-quality PNG &amp; JPG formats</li>
+                <li>Commercial usage rights</li>
+                <li>Delivery in 2 days</li>
             </ul>
             <a href="https://www.fiverr.com/mharis0341/design-a-custom-handwritten-signature-on-paper" target="_blank" rel="noopener" class="btn btn-ghost">Choose Start-Up</a>
           </article>
           <article class="package featured">
             <span class="badge">Most popular</span>
+            <span class="sale-tag sale-only">Save $30</span>
             <h3>Pro Business</h3>
+            <p class="pkg-tag">Your signature, plus learn to sign it</p>
+            <div class="price-row">
+              <span class="price-now sale-only">$50</span>
+              <span class="price-was sale-only">$80</span>
+              <span class="price-regular regular-only">$80</span>
+            </div>
+            <p class="pkg-who"><b>Best for:</b> anyone who wants to sign their new signature confidently by hand, not just use the digital file.</p>
             <ul>
-              <li>Everything in Start-Up</li>
-              <li>Signature practice sheet</li>
-              <li>Step-by-step video tutorial</li>
+                <li>Everything in Start-Up Business</li>
+                <li>Signature practice &amp; tracing sheet</li>
+                <li>Step-by-step video tutorial showing every stroke</li>
+                <li>Unlimited revisions on your chosen concept</li>
+                <li>Commercial usage rights</li>
+                <li>Delivery in 2 days</li>
             </ul>
-            <a href="https://www.fiverr.com/mharis0341/design-a-custom-handwritten-signature-on-paper" target="_blank" rel="noopener" class="btn">Choose Pro</a>
+            <a href="https://www.fiverr.com/mharis0341/design-a-custom-handwritten-signature-on-paper" target="_blank" rel="noopener" class="btn ">Choose Pro</a>
           </article>
-          <article class="package">
+          <article class="package ">
+            
+            <span class="sale-tag sale-only">Save $35</span>
             <h3>Premium Business</h3>
+            <p class="pkg-tag">Full name + initials, complete identity</p>
+            <div class="price-row">
+              <span class="price-now sale-only">$75</span>
+              <span class="price-was sale-only">$110</span>
+              <span class="price-regular regular-only">$110</span>
+            </div>
+            <p class="pkg-who"><b>Best for:</b> business owners, creators and brands who want both a full signature and an initials mark.</p>
             <ul>
-              <li>2 signatures: full name + initials</li>
-              <li>All Pro Business features</li>
-              <li>Practice sheets &amp; videos for both</li>
+                <li>2 signatures: full name + initials</li>
+                <li>5 handwritten concepts for each</li>
+                <li>Practice sheets &amp; video tutorials for both</li>
+                <li>All Pro Business features</li>
+                <li>Unlimited revisions on your chosen concepts</li>
+                <li>Commercial usage rights &middot; delivery in 2 days</li>
             </ul>
             <a href="https://www.fiverr.com/mharis0341/design-a-custom-handwritten-signature-on-paper" target="_blank" rel="noopener" class="btn btn-ghost">Choose Premium</a>
           </article>
+        </div>
+
+        <div class="pkg-explain">
+          <h3 class="group-title">What's included, explained</h3>
+          <div class="explain-grid">
+            <div><span class="ex-ico">✍️</span><h4>5 handwritten concepts</h4><p>I draw five different signature options for your name with a real pen on paper, in styles like powerful, simple, one-letter, presidential and legible.</p></div>
+            <div><span class="ex-ico">🔁</span><h4>Unlimited revisions</h4><p>Pick your favourite concept and I'll keep refining it until it feels exactly right. No limit on changes to your chosen design.</p></div>
+            <div><span class="ex-ico">🖼️</span><h4>Digital signature files</h4><p>Your final signature is cleaned up and delivered as high-quality PNG and JPG files, ready for documents, email, PDFs and branding.</p></div>
+            <div><span class="ex-ico">📄</span><h4>Practice &amp; tracing sheet</h4><p>A printable sheet so you can trace and practise your new signature until it comes naturally. Included in Pro and Premium.</p></div>
+            <div><span class="ex-ico">🎥</span><h4>Video tutorial</h4><p>A step-by-step video of your signature being written, stroke by stroke, so you can sign it yourself with confidence. Included in Pro and Premium.</p></div>
+            <div><span class="ex-ico">💼</span><h4>Commercial rights</h4><p>Use your signature anywhere: on business documents, social media, websites, merchandise and your personal brand.</p></div>
+          </div>
         </div>
       </div>
     </section>
@@ -292,6 +345,7 @@
     <!-- CTA -->
     <section class="cta">
       <div class="container cta-inner">
+        <p class="xmas-pill sale-only light">🎄 Christmas Sale ends 31 December</p>
         <h2>Ready for a signature that's truly yours?</h2>
         <p>One time, but a lifetime.</p>
         <a href="https://www.fiverr.com/mharis0341/design-a-custom-handwritten-signature-on-paper" target="_blank" rel="noopener" class="btn btn-gold">Order on Fiverr</a>
@@ -313,6 +367,6 @@
     <div class="lightbox-body" id="lightbox-body"></div>
   </div>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>
