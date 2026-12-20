@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M. Haris | Custom Handwritten Signature Design</title>
+  <meta name="description" content="Custom signature design, genuinely handwritten with a pen. No fonts, no templates, no AI. Professional signatures for business owners, creators and professionals." />
+  <meta property="og:title" content="M. Haris | Custom Handwritten Signature Design" />
+  <meta property="og:description" content="One Time, But a Lifetime! Pen-drawn signatures, delivered digitally with a practice sheet and video tutorial." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">M. Haris</a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#packages">Packages</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://www.fiverr.com/mharis0341/design-a-custom-handwritten-signature-on-paper" target="_blank" rel="noopener" class="btn btn-small">Order on Fiverr</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Open menu">&#9776;</button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Custom Signature Design &amp; Branding</p>
+        <h1>Your signature,<br /><em>drawn by hand.</em></h1>
+        <p class="lead">Every signature is genuinely handwritten with a pen. Never fonts, templates, AI or iPad. A mark that's yours, made once, and kept for a lifetime.</p>
+        <div class="hero-actions">
+          <a href="https://www.fiverr.com/mharis0341/design-a-custom-handwritten-signature-on-paper" target="_blank" rel="noopener" class="btn">Start your signature</a>
+          <a href="#work" class="btn btn-ghost">See the work</a>
+        </div>
+        <p class="rating"><span class="stars">★★★★★</span> 4.9 from 1,500+ reviews &middot; Level 2 Seller on Fiverr</p>
+        <img class="hero-signature" src="images/hero-signature.png" alt="Daniel Wilson - handwritten signature by M. Haris" />
+        <p class="hero-sig-name">Daniel Wilson</p>
+        <p class="tagline">"One Time, But a Lifetime!"</p>
+      </div>
+    </section>
+
+    <!-- PROMISE STRIP -->
+    <section class="strip">
+      <div class="container strip-inner">
+        <div><strong>100%</strong><span>Pen on paper</span></div>
+        <div><strong>5</strong><span>Initial concepts</span></div>
+        <div><strong>Unlimited</strong><span>Revisions on your pick</span></div>
+        <div><strong>Commercial</strong><span>Usage rights</span></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="container about-inner">
+        <div class="about-photo reveal">
+          <img src="images/about-maria.jpg" alt="Maria Haris, signature designer" loading="lazy" />
+        </div>
+        <div class="about-text">
+          <p class="eyebrow">About me</p>
+          <h2>Hi, I'm Maria Haris</h2>
+          <p>I'm a signature designer based in Islamabad, Pakistan, and every signature I create starts the same way: with a real pen on real paper.</p>
+          <p>No fonts, no templates, no AI and no iPad. I draw each concept by hand, refine the one you love, and turn it into clean digital files, so you get a signature that's genuinely yours.</p>
+          <p>As a Level 2 Seller on Fiverr with a 4.9 rating from 1,500+ reviews, I've helped professionals, business owners and creators around the world find a mark that feels like them.</p>
+          <p class="about-sign">One Time, But a Lifetime!</p>
+          <a href="https://www.fiverr.com/mharis0341/design-a-custom-handwritten-signature-on-paper" target="_blank" rel="noopener" class="btn">Work with me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="work" class="section">
+      <div class="container">
+        <p class="eyebrow">Portfolio</p>
+        <h2>Recent signatures</h2>
+        <p class="section-lead">A selection of client signatures. Each one started as ink on paper.</p>
+        <div class="gallery-group">
+          <h3 class="group-title">Digital signatures</h3>
+          <p class="group-lead">Clean final files on a white background, ready for documents and branding.</p>
+          <div class="gallery" id="gallery-signature"></div>
+          <div class="show-more-wrap"><button class="btn btn-ghost" id="show-more">Show more signatures</button></div>
+        </div>
+        <div class="gallery-group">
+          <h3 class="group-title">Handwritten on paper</h3>
+          <p class="group-lead">Every client gets five concepts drawn with a real pen on real paper.</p>
+          <div class="gallery gallery-paper" id="gallery-paper"></div>
+        </div>
+        <div class="gallery-group">
+          <h3 class="group-title">Signature brand mockups</h3>
+          <p class="group-lead">Signatures placed on photos, ready for social media and personal branding.</p>
+          <div class="gallery" id="gallery-logo"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">How it works</p>
+        <h2>From your name to your mark</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">01</span>
+            <h3>Share your brief</h3>
+            <p>Tell me your name, how you'll use the signature, and the feel you want: bold, elegant, minimal or flowing.</p>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <h3>Five hand-drawn concepts</h3>
+            <p>I draw five original options with a pen, scan them, and send them over for you to choose from.</p>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <h3>Refine until it's right</h3>
+            <p>Pick your favourite and we refine it with unlimited revisions until it feels like yours.</p>
+          </li>
+          <li>
+            <span class="step-num">04</span>
+            <h3>Delivery &amp; practice</h3>
+            <p>Receive clean digital files, plus a practice sheet and step-by-step video so you can sign it yourself.</p>
+          </li>
+        </ol>
+        <figure class="deliverables reveal">
+          <img src="images/practice-sheet-video.jpg" alt="Video tutorial and practice sheet included with your signature" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section id="packages" class="section">
+      <div class="container">
+        <p class="eyebrow">Packages</p>
+        <h2>Choose your package</h2>
+        <p class="section-lead">Every package includes 5 handwritten concepts and unlimited revisions of your chosen design.</p>
+        <div class="packages">
+          <article class="package">
+            <h3>Start-Up Business</h3>
+            <p class="price">From $30</p>
+            <ul>
+              <li>5 handwritten signature concepts</li>
+              <li>1 final digital file</li>
+              <li>PNG &amp; JPG formats</li>
+              <li>Commercial usage rights</li>
+            </ul>
+            <a href="https://www.fiverr.com/mharis0341/design-a-custom-handwritten-signature-on-paper" target="_blank" rel="noopener" class="btn btn-ghost">Choose Start-Up</a>
+          </article>
+          <article class="package featured">
+            <span class="badge">Most popular</span>
+            <h3>Pro Business</h3>
+            <ul>
+              <li>Everything in Start-Up</li>
+              <li>Signature practice sheet</li>
+              <li>Step-by-step video tutorial</li>
+            </ul>
+            <a href="https://www.fiverr.com/mharis0341/design-a-custom-handwritten-signature-on-paper" target="_blank" rel="noopener" class="btn">Choose Pro</a>
+          </article>
+          <article class="package">
+            <h3>Premium Business</h3>
+            <ul>
+              <li>2 signatures: full name + initials</li>
+              <li>All Pro Business features</li>
+              <li>Practice sheets &amp; videos for both</li>
+            </ul>
+            <a href="https://www.fiverr.com/mharis0341/design-a-custom-handwritten-signature-on-paper" target="_blank" rel="noopener" class="btn btn-ghost">Choose Premium</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">Client love</p>
+        <h2>What clients say</h2>
+        <p class="section-lead">Real reviews from clients around the world. <strong>4.9 ★</strong> average from 1,500+ reviews on Fiverr.</p>
+        <div class="reviews">
+          <div class="review-col">
+          <article class="review reveal">
+            <div class="review-head">
+              <span class="avatar">E</span>
+              <div><strong>ema_digio</strong><span class="country">🇮🇹 Italy</span></div>
+              
+            </div>
+            <div class="review-stars">★★★★★ <span>5.0</span></div>
+            <p>"Extremely professional, precise, and remarkably fast delivery! She understood my exact requirements right away, combining institutional authority with everyday practicality. She delivered an elegant, clean, and well-balanced signature and initials monogram well ahead of schedule. Great communication throughout the entire process. Highly recommended!"</p>
+            <div class="review-meta"><span><b>$50</b> Price</span><span><b>1 day</b> Delivery</span></div>
+          </article>
+          <article class="review reveal">
+            <div class="review-head">
+              <span class="avatar">A</span>
+              <div><strong>arthur_warreno</strong><span class="country">🇺🇸 United States</span></div>
+              
+            </div>
+            <div class="review-stars">★★★★★ <span>5.0</span></div>
+            <p>"The final result was much better than I expected. You can definitely see the difference in quality compared with cheaper signature services. Very happy with my purchase."</p>
+            <div class="review-meta"><span><b>$50</b> Price</span><span><b>1 day</b> Delivery</span></div>
+          </article>
+          </div>
+          <div class="review-col">
+          <article class="review reveal">
+            <div class="review-head">
+              <span class="avatar">P</span>
+              <div><strong>pplulu</strong><span class="country">🇸🇦 Saudi Arabia</span></div>
+              
+            </div>
+            <div class="review-stars">★★★★★ <span>5.0</span></div>
+            <p>"Maria was an absolute pleasure to work with! She is incredibly kind, patient, creative, and genuinely passionate about her work. Throughout the entire process, she showed great dedication, professionalism, and a willingness to explore different creative directions to bring my vision to life. What I appreciated most was her patience, flexibility, and openness to feedback. I'm truly grateful for her time, effort, and creativity, and I would happily recommend her to anyone looking for a talented and dedicated designer. Thank you, Maria! ❤️"</p>
+            <div class="review-meta"><span><b>$50</b> Price</span><span><b>4 days</b> Delivery</span></div>
+          </article>
+          <article class="review reveal">
+            <div class="review-head">
+              <span class="avatar">R</span>
+              <div><strong>rachelbiasi</strong><span class="country">🇺🇸 United States</span></div>
+              <span class="review-badge">Repeat client · 4+ orders</span>
+            </div>
+            <div class="review-stars">★★★★★ <span>5.0</span></div>
+            <p>"Very quick responder and did my tasks great!"</p>
+            <div class="review-meta"><span><b>$200–$400</b> Price</span><span><b>7 days</b> Delivery</span></div>
+          </article>
+          </div>
+          <div class="review-col">
+          <article class="review review-stat reveal">
+            <div class="stat-big">4.9<span>★</span></div>
+            <p class="stat-line">Average rating from <b>1,500+</b> reviews</p>
+            <p class="stat-sub">Level 2 Seller on Fiverr · Clients across the US, Europe &amp; the Middle East</p>
+          </article>
+          <article class="review reveal">
+            <div class="review-head">
+              <span class="avatar">F</span>
+              <div><strong>flosch1980</strong><span class="country">🇩🇪 Germany</span></div>
+              <span class="review-badge">Repeat client</span>
+            </div>
+            <div class="review-stars">★★★★★ <span>5.0</span></div>
+            <p>"An absolute professional! I had very specific ideas and wanted to combine various elements into two custom signature versions. Maria was extremely patient, implemented every single detail with incredible skill, and delivered a final design that is nothing short of perfection. The value for money is outstanding…"</p>
+            <div class="review-meta"><span><b>$50</b> Price</span><span><b>2 days</b> Delivery</span></div>
+          </article>
+          </div>
+        </div>
+        <h3 class="group-title orders-title">Recent completed orders</h3>
+        <p class="group-lead">Premium signature packages delivered to happy clients.</p>
+        <div class="orders">
+          <div class="order"><span class="order-status">Completed</span><span class="order-title">Handwritten signature design + tutorial</span><span class="order-date">Dec 2024</span><span class="order-price">$135</span></div>
+          <div class="order"><span class="order-status">Completed</span><span class="order-title">Handwritten signature design + tutorial</span><span class="order-date">Nov 2024</span><span class="order-price">$120</span></div>
+          <div class="order"><span class="order-status">Completed</span><span class="order-title">Handwritten signature design + tutorial</span><span class="order-date">Oct 2024</span><span class="order-price">$120</span></div>
+          <div class="order"><span class="order-status">Completed</span><span class="order-title">Handwritten signature design + tutorial</span><span class="order-date">Sep 2024</span><span class="order-price">$118.75</span></div>
+          <div class="order"><span class="order-status">Completed</span><span class="order-title">Handwritten signature design + tutorial</span><span class="order-date">Aug 2024</span><span class="order-price">$110</span></div>
+          <div class="order"><span class="order-status">Completed</span><span class="order-title">Handwritten signature design + tutorial</span><span class="order-date">Aug 2024</span><span class="order-price">$120</span></div>
+        </div>
+        <div class="show-more-wrap"><a href="https://www.fiverr.com/mharis0341/design-a-custom-handwritten-signature-on-paper" target="_blank" rel="noopener" class="btn">Read all reviews on Fiverr</a></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container narrow">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions</h2>
+        <details>
+          <summary>Are the signatures really handwritten?</summary>
+          <p>Yes. Every concept is drawn with a pen on paper, then scanned and cleaned up digitally. No fonts, templates, AI tools or iPad drawing.</p>
+        </details>
+        <details>
+          <summary>Can I use my signature for my business?</summary>
+          <p>Yes. All packages include commercial usage rights, so you can use it on documents, branding, social media and more.</p>
+        </details>
+        <details>
+          <summary>How many revisions do I get?</summary>
+          <p>Unlimited revisions on the concept you choose from the first five.</p>
+        </details>
+        <details>
+          <summary>Will I be able to sign it myself?</summary>
+          <p>The Pro and Premium packages include a practice sheet and a step-by-step video tutorial so you can learn your new signature.</p>
+        </details>
+        <details>
+          <summary>How do I order?</summary>
+          <p>All orders are placed through Fiverr, so your payment and delivery are protected. Click any "Order" button to get started.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="container cta-inner">
+        <h2>Ready for a signature that's truly yours?</h2>
+        <p>One time, but a lifetime.</p>
+        <a href="https://www.fiverr.com/mharis0341/design-a-custom-handwritten-signature-on-paper" target="_blank" rel="noopener" class="btn btn-gold">Order on Fiverr</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> M. Haris &middot; Custom Signature Design &amp; Branding</span>
+      <a href="https://www.fiverr.com/mharis0341/design-a-custom-handwritten-signature-on-paper" target="_blank" rel="noopener">fiverr.com/mharis0341</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <div class="lightbox-body" id="lightbox-body"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
